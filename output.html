@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Garden View Studio output</title>
+    <style>
+      html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+      #out { position: fixed; inset: 0; }
+      .stage { position: absolute; inset: 0; overflow: hidden; }
+      .stage-world { position: absolute; left: 0; top: 0; }
+      .stage-world > div { position: absolute; inset: 0; pointer-events: none; }
+      .stage-bg-video { width: 100%; height: 100%; object-fit: cover; }
+      .stage-item { position: absolute; left: 0; top: 0; will-change: transform; }
+      .model-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .stage-vignette { z-index: 3; }
+      #msg { position: fixed; left: 12px; bottom: 12px; font: 600 14px system-ui, sans-serif; color: #fff; background: rgba(0,0,0,.6); padding: 8px 12px; border-radius: 8px; display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="out"></div>
+    <div id="msg"></div>
+    <script type="module" src="/src/output.ts"></script>
+  </body>
+</html>

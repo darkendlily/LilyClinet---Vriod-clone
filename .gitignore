@@ -1,0 +1,7 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+examples/plugin-node/token.txt
+*.log
+.DS_Store
